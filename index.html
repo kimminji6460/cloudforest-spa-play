@@ -26,11 +26,19 @@
         height: 100vh;
         height: 100dvh;
       }
+      /* 주소창을 접고 펴도 영업 도중 배치가 튀지 않도록 최소 화면 높이를 읽는다. */
+      #game::before {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 100svh;
+        pointer-events: none;
+      }
       canvas {
         display: block;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-BPe8Acxe.js"></script>
+    <script type="module" crossorigin src="./assets/index-BH84WWgC.js"></script>
   </head>
   <body>
     <div id="game"></div>

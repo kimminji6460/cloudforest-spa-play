@@ -20,12 +20,11 @@
 | `sfx_shower.mp3` | 샤워 시작 ‘쏴아아’ | [Shower.ogg](https://commons.wikimedia.org/wiki/File:Shower.ogg) | natalie (pdsounds.org) | [퍼블릭 도메인](https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org) | 물이 고르게 나오는 3.0~4.45초 구간, 앞뒤 페이드 |
 | `sfx_plop_1.mp3` | 탕에 들어가는 순간 ‘또잉~’, 온도계를 눌러 탕 온도가 오른 순간 | [Interface Sounds — drop_004.ogg](https://kenney.nl/assets/interface-sounds) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 짧은 메아리 두 번을 더해 여운을 만듦, 0.55초 |
 | `sfx_plop_2.mp3` | 탕에 들어가는 순간 ‘또잉~’, 온도계를 눌러 탕 온도가 오른 순간 (변형) | [Interface Sounds — drop_002.ogg](https://kenney.nl/assets/interface-sounds) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 짧은 메아리 두 번을 더해 여운을 만듦, 0.5초 |
-| `sfx_gulp.mp3` | 음료를 받아 마실 때 ‘꼴깍꼴깍’ | [Swallowing gulp.ogg](https://commons.wikimedia.org/wiki/File:Swallowing_gulp.ogg) | gregoryweir (pdsounds.org) | [퍼블릭 도메인](https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org) | 삼키는 소리 한 번(0.06~0.30초)을 두 번 이어 붙이고 두 번째는 음높이 9% 올림 |
+| `sfx_sip.mp3` | 물이나 음료를 마실 때 ‘뽀글·뽁’ | [Interface Sounds — drop_002.ogg](https://kenney.nl/assets/interface-sounds) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 높이가 다른 두 물방울을 짧게 이어 붙이고 고음을 부드럽게 줄임 |
+| `sfx_sip.mp3` | 물이나 음료를 마실 때 ‘뽀글·뽁’ | [Interface Sounds — drop_004.ogg](https://kenney.nl/assets/interface-sounds) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 높이가 다른 두 물방울을 짧게 이어 붙이고 고음을 부드럽게 줄임 |
 | `sfx_chew.mp3` | 음식을 먹을 때 ‘콱콱’ | [Apple crunch.wav](https://freesound.org/people/pallen33/sounds/405629/) | pallen33 (Freesound) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 씹는 소리 두 번(2.58~3.00초, 4.22~4.66초)을 이어 붙임, 250Hz 아래 제거, 음높이 18% 올림 |
 | `sfx_arcade.mp3` | 오락기 게임 시작 ‘삐용삐용’ | [Digital Audio — laser7.ogg](https://kenney.nl/assets/digital-audio) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 반복되는 소리 중 앞의 두 번(0.04~0.70초)만 사용 |
 | `sfx_sleep.mp3` | 잠들 때 ‘피유우~’ (사람 목소리·숨소리가 아닌 전자음) | [Digital Audio — highDown.ogg](https://kenney.nl/assets/digital-audio) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 내려가는 전자음을 0.62배로 느리고 낮게, 2.6kHz 위를 줄이고 옅은 메아리 한 번, 길게 사라지는 페이드 (0.95초) |
-| `sfx_sulk.mp3` | 받아 주지 않은 요청에 손님이 화난 순간, 토라진 ‘흥, 뿌우’ (동물·사람 소리가 아닌 전자음) | [Digital Audio — phaserDown1.ogg](https://kenney.nl/assets/digital-audio) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 내려가는 전자음 하나로 두 마디를 만듦: 앞부분만 짧게(음높이 45% 올림) + 전체(25% 올림), 0.42초 |
-| `sfx_huff.mp3` | 손님이 요청을 포기한 순간 ‘쒹쒹’ | [Sharp Breathing](https://freesound.org/people/sblitzer/sounds/777240/) | sblitzer (Freesound) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 코로 들이쉬는 숨 두 번(6.45~7.14초, 12.74~13.57초)을 이어 붙이고 1.7배 빠르게 |
 
 ## 라이선스를 확인한 근거
 
@@ -40,12 +39,9 @@
 - **Shower.ogg** — 위키미디어 공용 {{PD-author}}·{{PD-pdsounds.org}}: 저작자가 퍼블릭 도메인으로 공개. 내려받은 주소: <https://upload.wikimedia.org/wikipedia/commons/b/bd/Shower.ogg>
 - **Interface Sounds — drop_004.ogg** — 팩에 포함된 License.txt (Interface Sounds 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Interface%20Sounds/Audio/drop_004.ogg>
 - **Interface Sounds — drop_002.ogg** — 팩에 포함된 License.txt (Interface Sounds 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Interface%20Sounds/Audio/drop_002.ogg>
-- **Swallowing gulp.ogg** — 위키미디어 공용 {{PD-author}}·{{PD-pdsounds.org}}: 저작자가 퍼블릭 도메인으로 공개. 내려받은 주소: <https://upload.wikimedia.org/wikipedia/commons/d/d5/Swallowing_gulp.ogg>
 - **Apple crunch.wav** — Freesound 소리 페이지의 라이선스 표시 (Creative Commons 0). 공개 미리듣기(HQ mp3)에서 가공. 내려받은 주소: <https://cdn.freesound.org/previews/405/405629_7415685-hq.mp3>
 - **Digital Audio — laser7.ogg** — 팩에 포함된 License.txt (Digital Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Digital%20Audio/Audio/laser7.ogg>
 - **Digital Audio — highDown.ogg** — 팩에 포함된 License.txt (Digital Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Digital%20Audio/Audio/highDown.ogg>
-- **Digital Audio — phaserDown1.ogg** — 팩에 포함된 License.txt (Digital Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Digital%20Audio/Audio/phaserDown1.ogg>
-- **Sharp Breathing** — Freesound 소리 페이지의 라이선스 표시 (Creative Commons 0). 공개 미리듣기(HQ mp3)에서 가공. 내려받은 주소: <https://cdn.freesound.org/previews/777/777240_6637944-hq.mp3>
 
 ## 참고
 
@@ -53,4 +49,4 @@
 - Freesound 음원은 로그인 없이 받을 수 있는 공개 미리듣기 파일(HQ mp3)에서 가공했다. 라이선스는 원본과 같다.
 - 배경음악은 Komiku 가 직접 만든 곡이다. 다른 게임의 원작 음원은 쓰지 않았다. 공식 배포처는 표의 loyaltyfreakmusic.com 앨범 페이지이고, 곡 하나만 받을 수 있는 archive.org 보관본에서 내려받았다.
 - 배경음악과 물소리는 게임에서 따로 반복 재생한다. 물소리는 음악 크기의 약 5%로만 섞는다 (파일 평균 음량: 음악 -23.2dB, 물 -30.4dB → 비율은 `src/config/audio.ts` 의 `bgm.waterRatio`).
-- 크레딧 표기 예: “Music: Komiku – Time to live a musical adventure ! (CC0) / Sound effects: Kenney (kenney.nl), FractalStudios, pallen33, sblitzer (freesound.org), natalie, gregoryweir, cori (pdsounds.org)”
+- 크레딧 표기 예: “Music: Komiku – Time to live a musical adventure ! (CC0) / Sound effects: Kenney (kenney.nl), FractalStudios, pallen33 (freesound.org), natalie, cori (pdsounds.org)”
