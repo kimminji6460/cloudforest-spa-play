@@ -37,29 +37,40 @@
       canvas {
         display: block;
       }
-      #save-menu { box-sizing: border-box; width: min(320px, 90vw); padding: 22px; color: #5b3f2e;
+      dialog { box-sizing: border-box; width: min(320px, 90vw); padding: 22px; color: #5b3f2e;
         background: #fff8ed; border: 2px solid #d5b593; border-radius: 20px; font: 15px/1.5 system-ui,sans-serif; }
-      #save-menu::backdrop { background: #352b2580; }
-      #save-menu h2 { margin: 0; font-size: 20px; }
-      #save-menu p { margin: 10px 0; }
-      #save-menu .action { display: block; box-sizing: border-box; width: 100%; margin-top: 8px; padding: 9px;
+      dialog::backdrop { background: #352b2580; }
+      dialog h2 { margin: 0; font-size: 20px; }
+      dialog p { margin: 10px 0; }
+      dialog .action { display: block; box-sizing: border-box; width: 100%; margin-top: 8px; padding: 9px;
         border-radius: 12px; border: 1px solid #d5b593; background: #fffdf8; color: inherit; font: inherit;
         text-align: center; text-decoration: none; cursor: pointer; }
-      #save-menu .action[hidden] { display: none; }
-      #save-menu form button { background: #ffe2a4; }
+      dialog .action[hidden] { display: none; }
+      dialog form button { background: #ffe2a4; }
     </style>
-    <script type="module" crossorigin src="./assets/index-BLlbabm8.js"></script>
+    <script type="module" crossorigin src="./assets/index-BKBNRDEg.js"></script>
   </head>
   <body>
     <div id="game"></div>
     <dialog id="save-menu" aria-labelledby="save-title">
       <h2 id="save-title">게임 저장</h2>
       <p role="status"></p>
-      <p>카톡에서 Safari로 옮기거나 다른 폰에서 이어 하려면 저장 파일을 사용하세요.</p>
+      <div data-handoff hidden>
+        <a class="action" data-external>기본 브라우저로 이어하기</a>
+        <p data-handoff-help>현재 영업을 이어서 열어요. 이 주소를 공유하면 받은 사람도 같은 기록에서 시작해요.</p>
+        <button type="button" class="action" data-copy hidden>이어하기 링크 복사</button>
+      </div>
       <a class="action" download>저장 파일 받기</a>
       <label class="action">저장 파일 불러오기<input type="file" accept=".json,application/json" hidden /></label>
       <button class="action" type="button" data-restore hidden>이 기록으로 이어하기</button>
       <form method="dialog"><button class="action">게임으로 돌아가기</button></form>
+    </dialog>
+    <dialog id="resume-choice" aria-labelledby="resume-title">
+      <h2 id="resume-title">이어할 기록</h2><p></p>
+      <form method="dialog">
+        <button class="action" value="resume">카톡 기록</button>
+        <button class="action" value="local">이 브라우저 기록</button>
+      </form>
     </dialog>
   </body>
 </html>
