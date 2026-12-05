@@ -8,6 +8,8 @@
 
 | 파일 | 쓰임 | 원본 | 저작자 | 라이선스 | 가공 |
 | --- | --- | --- | --- | --- | --- |
+| `sfx_firewood.wav` | 사우나 온도를 올릴 때 짧은 장작 타닥임 | [Apple crunch.wav](https://freesound.org/people/pallen33/sounds/405629/) | pallen33 (Freesound) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 잔잔한 바스락거림 위에 짧은 나무 타닥임 세 번을 엇갈려 배치 |
+| `sfx_firewood.wav` | 사우나 온도를 올릴 때 짧은 장작 타닥임 | [UI Audio — switch23.ogg](https://kenney.nl/assets/ui-audio) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 잔잔한 바스락거림 위에 짧은 나무 타닥임 세 번을 엇갈려 배치 |
 | `bgm_musical_adventure.mp3` | 배경음악 (따뜻하고 조용한 멜로디, 반복) | [Komiku — Time to live a musical adventure ! (앨범 Animal Summer Music Camp, 2020)](https://loyaltyfreakmusic.com/music/animal-summer-music-camp/) | Komiku (Loyalty Freak Music) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 곡이 같은 내용을 두 번 연주하므로 첫 번째 연주(0~66.78초)만 잘라 반복 구간으로 사용. 음량만 낮추고 음색·속도는 원본 그대로 |
 | `amb_stream.mp3` | 배경음악 뒤에 약 5% 크기로 깔리는 물소리 (반복) | [363120 fractalstudios water-trickle.wav](https://commons.wikimedia.org/wiki/File:363120_fractalstudios_water-trickle.wav) | FractalStudios (Freesound) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 3~30초 구간, 180Hz~5.2kHz만 남겨 멀리서 들리게 함, 끝과 처음을 3초 겹쳐 24초 무한 반복 구간 제작 |
 | `sfx_tap_1.wav` | 요청 말풍선을 누른 순간 ‘도각’ | [UI Audio — switch23.ogg](https://kenney.nl/assets/ui-audio) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 스위치가 눌리는 구간(0.126~0.256초)만 사용, 끝 페이드. 음색·음높이는 원본 그대로 |
@@ -26,16 +28,16 @@
 
 ## 라이선스를 확인한 근거
 
+- **Apple crunch.wav** — Freesound 소리 페이지의 라이선스 표시 (Creative Commons 0). 공개 미리듣기(HQ mp3)에서 가공. 내려받은 주소: <https://cdn.freesound.org/previews/405/405629_7415685-hq.mp3>
+- **UI Audio — switch23.ogg** — 팩에 포함된 License.txt (UI Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/UI%20Audio/Audio/switch23.ogg>
 - **Komiku — Time to live a musical adventure ! (앨범 Animal Summer Music Camp, 2020)** — 작곡가 공식 사이트의 앨범 페이지가 ‘By : Komiku’, ‘Licence’ 항목에 CC0 1.0 을 표시. 파일은 같은 앨범을 CC0 로 보관한 archive.org 항목 komiku-animal-summer-music-camp 의 FLAC (sha1 42a26cc30f1446e2f10b9696b48a5d24320a749e). 게임 원작 음원이 아니라 작곡가가 직접 만든 곡이다. 내려받은 주소: <https://archive.org/download/komiku-animal-summer-music-camp/Komiku%20-%20Animal%20Summer%20Music%20Camp%20-%2001%20Time%20to%20live%20a%20musical%20adventure%20%21.flac>
 - **363120 fractalstudios water-trickle.wav** — 위키미디어 공용 라이선스 메타데이터(CC0)와 원 출처 freesound.org/people/FractalStudios/sounds/363120/ 의 CC0 표시. 내려받은 주소: <https://upload.wikimedia.org/wikipedia/commons/a/a6/363120_fractalstudios_water-trickle.wav>
-- **UI Audio — switch23.ogg** — 팩에 포함된 License.txt (UI Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/UI%20Audio/Audio/switch23.ogg>
 - **UI Audio — switch21.ogg** — 팩에 포함된 License.txt (UI Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/UI%20Audio/Audio/switch21.ogg>
 - **UI Audio — switch24.ogg** — 팩에 포함된 License.txt (UI Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/UI%20Audio/Audio/switch24.ogg>
 - **English coins.ogg** — 위키미디어 공용 라이선스 메타데이터: Public domain, 저작자 표시 불필요. 원 출처 pdsounds.org 의 저작자 cori 가 퍼블릭 도메인으로 공개한 실제 동전 녹음. 내려받은 주소: <https://upload.wikimedia.org/wikipedia/commons/f/f3/English_coins.ogg>
 - **Shower.ogg** — 위키미디어 공용 {{PD-author}}·{{PD-pdsounds.org}}: 저작자가 퍼블릭 도메인으로 공개. 내려받은 주소: <https://upload.wikimedia.org/wikipedia/commons/b/bd/Shower.ogg>
 - **Interface Sounds — drop_004.ogg** — 팩에 포함된 License.txt (Interface Sounds 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Interface%20Sounds/Audio/drop_004.ogg>
 - **Interface Sounds — drop_002.ogg** — 팩에 포함된 License.txt (Interface Sounds 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Interface%20Sounds/Audio/drop_002.ogg>
-- **Apple crunch.wav** — Freesound 소리 페이지의 라이선스 표시 (Creative Commons 0). 공개 미리듣기(HQ mp3)에서 가공. 내려받은 주소: <https://cdn.freesound.org/previews/405/405629_7415685-hq.mp3>
 - **Digital Audio — laser7.ogg** — 팩에 포함된 License.txt (Digital Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Digital%20Audio/Audio/laser7.ogg>
 - **Digital Audio — highDown.ogg** — 팩에 포함된 License.txt (Digital Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Digital%20Audio/Audio/highDown.ogg>
 
