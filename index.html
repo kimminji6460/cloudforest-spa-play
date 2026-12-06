@@ -57,8 +57,12 @@
       #feedback-mailbox .action[type="submit"] { background: #f6ce80; text-align: center; font-weight: 700; }
       #feedback-mailbox .action[type="button"] { text-align: center; }
       #feedback-mailbox [role="status"]:empty { display: none; }
+      #developer-tea .action { text-align: center; }
+      #developer-tea input { box-sizing: border-box; width: 100%; padding: 9px; text-align: center;
+        border: 1px solid #d5b593; border-radius: 8px; color: inherit; background: #fffdf8; font: 17px system-ui,sans-serif; user-select: text; -webkit-user-select: text; }
+      #developer-tea [role="status"]:empty { display: none; }
     </style>
-    <script type="module" crossorigin src="./assets/index-CYqJ_mgP.js"></script>
+    <script type="module" crossorigin src="./assets/index-DZF3RHWn.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BmyqhxbJ.css">
   </head>
   <body>
@@ -81,6 +85,15 @@
         <button class="action" type="submit">익명으로 보내기</button>
         <button class="action" type="button">닫기</button>
       </form>
+    </dialog>
+    <dialog id="developer-tea" aria-labelledby="tea-title">
+      <h2 id="tea-title">민지에게 식혜 한 잔 사주기 🥤</h2>
+      <p>구름숲이 마음에 드셨다면 100원이면 충분해요. 마음 가는 만큼만 보내 주세요.<br>식혜 마시고 힘내서 더 개발할게요!</p>
+      <div data-account hidden><p data-holder></p><input readonly aria-label="후원 계좌번호">
+        <button class="action" data-copy type="button">계좌번호 복사</button>
+      </div>
+      <p role="status" aria-live="polite"></p>
+      <form method="dialog"><button class="action" autofocus>닫기</button></form>
     </dialog>
     <dialog id="save-menu" aria-labelledby="save-title">
       <h2 id="save-title">게임 저장</h2>
