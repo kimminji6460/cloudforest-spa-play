@@ -46,14 +46,27 @@
         border-radius: 12px; border: 1px solid #d5b593; background: #fffdf8; color: inherit; font: inherit;
         text-align: center; text-decoration: none; cursor: pointer; }
       dialog .action[hidden] { display: none; }
-      #save-menu form .action { background: #f6ce80; border-color: #bc9150; color: #4e3a26; font-weight: 700; }
+      #update-notice { width: min(350px, 90vw); max-height: 88dvh; overflow: auto; touch-action: pan-y; }
+      #update-notice ul { padding-left: 1.25em; margin: 14px 0 20px; }
+      #update-notice li + li { margin-top: 8px; }
+      #update-notice .action, #save-menu form .action { background: #f6ce80; border-color: #bc9150; color: #4e3a26; font-weight: 700; }
       #save-menu form .action:active { background: #edbd67; }
     </style>
-    <script type="module" crossorigin src="./assets/index-DDfqXed4.js"></script>
+    <script type="module" crossorigin src="./assets/index-DWPWmrma.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BmyqhxbJ.css">
   </head>
   <body>
     <div id="game"></div>
+    <dialog id="update-notice" aria-labelledby="update-title">
+      <h2 id="update-title">구름숲 업데이트</h2>
+      <ul>
+        <li>프론트 직원 2를 고용하면 샤워를 마친 손님에게 수건을 가져다줘요.</li>
+        <li>별가마에 네 자리를 두 줄로 놓았어요. 오로라탕에서는 손님 머리 위로 하트가 연달아 떠요.</li>
+        <li>인형뽑기는 기계 앞에서 즐겨요. 창가를 비우고 바닥 화살표도 지웠어요.</li>
+        <li>상점에서 가사 없는 캐럴 ‘Jingle Bells’를 들어보세요. 기존 캐럴을 샀다면 바로 들을 수 있어요.</li>
+      </ul>
+      <form method="dialog"><button class="action" autofocus>게임 시작</button></form>
+    </dialog>
     <dialog id="save-menu" aria-labelledby="save-title">
       <h2 id="save-title">게임 저장</h2>
       <p role="status"></p>
@@ -65,6 +78,7 @@
       <a class="action" download>저장 파일 받기</a>
       <label class="action">저장 파일 불러오기<input type="file" accept=".json,application/json" hidden /></label>
       <button class="action" type="button" data-restore hidden>이 기록으로 이어하기</button>
+      <a class="action" href="./assets/audio/CREDITS.md" target="_blank" rel="noopener">음원 크레딧</a>
       <form method="dialog"><button class="action">게임으로 돌아가기</button></form>
     </dialog>
     <dialog id="resume-choice" aria-labelledby="resume-title">

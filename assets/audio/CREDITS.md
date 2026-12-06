@@ -1,7 +1,6 @@
 # 음원 출처와 라이선스
 
-이 폴더의 음원은 모두 CC0 1.0 또는 퍼블릭 도메인 원본을 가공한 것이다.
-상업적 이용, 수정, 재배포가 허용되고 저작자 표시 의무가 없다. 아래 표기는 출처 기록과 감사의 뜻으로 남긴다.
+음원별 저작자, 이용 조건과 가공 내역은 아래 표에 기재했다.
 
 - 라이선스 확인일: 2026-12-04 ~ 2026-12-06 (각 출처 페이지에서 파일별로 확인)
 - 이 문서는 `tools/audio/build_audio.py` 가 만든다 (생성일 2026-12-06). 직접 고치지 말고 스크립트의 표를 고친다.
@@ -27,6 +26,7 @@
 | `sfx_sleep.mp3` | 잠들 때 ‘피유우~’ (사람 목소리·숨소리가 아닌 전자음) | [Digital Audio — highDown.ogg](https://kenney.nl/assets/digital-audio) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 내려가는 전자음을 0.62배로 느리고 낮게, 2.6kHz 위를 줄이고 옅은 메아리 한 번, 길게 사라지는 페이드 (0.95초) |
 | `bgm_cider.mp3` | 상점에서 구매하는 배경음악 | [Apple Cider](https://github.com/gdquest-demos/godot-open-rpg/blob/d59f2f71bc046ac53239a4e590861269e7100a36/CREDITS.md) | Zane Little Music | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 전체 곡을 기본 음악 음량에 맞춰 인코딩 |
 | `bgm_insect.mp3` | 상점에서 구매하는 배경음악 | [Insect Factory](https://github.com/gdquest-demos/godot-open-rpg/blob/d59f2f71bc046ac53239a4e590861269e7100a36/CREDITS.md) | Zane Little Music | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 전체 곡을 기본 음악 음량에 맞춰 인코딩 |
+| `bgm_jingle_bells.mp3` | 상점 캐럴 | [Jingle Bells](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100187) | Kevin MacLeod (incompetech.com) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | 원곡 전체를 기본 음악 음량에 맞춰 인코딩 |
 
 ## 라이선스를 확인한 근거
 
@@ -44,14 +44,13 @@
 - **Digital Audio — highDown.ogg** — 팩에 포함된 License.txt (Digital Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Digital%20Audio/Audio/highDown.ogg>
 - **Apple Cider** — GDQuest 크레딧에 곡별 작곡가와 CC0가 명시되어 있다. 내려받은 주소: <https://raw.githubusercontent.com/gdquest-demos/godot-open-rpg/d59f2f71bc046ac53239a4e590861269e7100a36/assets/music/Apple%20Cider.mp3>
 - **Insect Factory** — GDQuest 크레딧에 곡별 작곡가와 CC0가 명시되어 있다. 내려받은 주소: <https://raw.githubusercontent.com/gdquest-demos/godot-open-rpg/d59f2f71bc046ac53239a4e590861269e7100a36/assets/music/Insect%20Factory.mp3>
+- **Jingle Bells** — Wikimedia Commons의 같은 ISRC 녹음에 CC BY 3.0과 연주자 표기가 있다. 내려받은 주소: <https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jingle%20Bells%203.mp3>
 
 ## 참고
-
-- winter wonderland (bgm_carol.wav) — 게임용 오리지널 6/8박자 캐럴 · 핸드벨, 썰매 방울, 첼레스타. 외부 녹음 샘플 없이 합성했습니다.
 
 - sfx_ice.wav는 이 게임에서 합성한 짧은 얼음 충돌음이다.
 - Kenney 팩의 정식 배포처는 표의 kenney.nl 페이지다. kenney.nl 이 자동 도구의 접근을 막고 있어, 원본 파일명과 팩별 License.txt 가 그대로 들어 있는 공개 저장소에서 받았다. 정식 배포처에서 같은 이름의 파일을 받아 `tools/audio/raw` 에 넣고 다시 빌드할 수 있다.
 - Freesound 음원은 로그인 없이 받을 수 있는 공개 미리듣기 파일(HQ mp3)에서 가공했다. 라이선스는 원본과 같다.
-- 배경음악은 Komiku 가 직접 만든 곡이다. 다른 게임의 원작 음원은 쓰지 않았다. 공식 배포처는 표의 loyaltyfreakmusic.com 앨범 페이지이고, 곡 하나만 받을 수 있는 archive.org 보관본에서 내려받았다.
+- 기본 배경음악은 Komiku 가 직접 만든 곡이다. 다른 게임의 원작 음원은 쓰지 않았다. 공식 배포처는 표의 loyaltyfreakmusic.com 앨범 페이지이고, 곡 하나만 받을 수 있는 archive.org 보관본에서 내려받았다.
 - 배경음악과 물소리는 게임에서 따로 반복 재생한다. 물소리는 음악 크기의 약 5%로만 섞는다 (파일 평균 음량: 음악 -23.2dB, 물 -30.4dB → 비율은 `src/config/audio.ts` 의 `bgm.waterRatio`).
 - 크레딧 표기 예: “Music: Komiku – Time to live a musical adventure ! (CC0) / Sound effects: Kenney (kenney.nl), FractalStudios, pallen33 (freesound.org), natalie, cori (pdsounds.org)”
