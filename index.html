@@ -51,8 +51,14 @@
       #update-notice li + li { margin-top: 8px; }
       #update-notice .action, #save-menu form .action { background: #f6ce80; border-color: #bc9150; color: #4e3a26; font-weight: 700; }
       #save-menu form .action:active { background: #edbd67; }
+      #feedback-mailbox { max-height: 88dvh; overflow-y: auto; }
+      #feedback-mailbox textarea { box-sizing: border-box; width: 100%; padding: 12px; font: 16px/1.4 system-ui,sans-serif;
+        color: inherit; background: #fffdf8; border: 1px solid #bc9b77; border-radius: 10px; resize: vertical; user-select: text; -webkit-user-select: text; }
+      #feedback-mailbox .action[type="submit"] { background: #f6ce80; text-align: center; font-weight: 700; }
+      #feedback-mailbox .action[type="button"] { text-align: center; }
+      #feedback-mailbox [role="status"]:empty { display: none; }
     </style>
-    <script type="module" crossorigin src="./assets/index-DF7oj5-l.js"></script>
+    <script type="module" crossorigin src="./assets/index-CYqJ_mgP.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BmyqhxbJ.css">
   </head>
   <body>
@@ -60,10 +66,21 @@
     <dialog id="update-notice" aria-labelledby="update-title">
       <h2 id="update-title">구름숲 업데이트</h2>
       <ul>
+        <li>상점 아래 고객의 소리 우편함에서 개발자 민지에게 익명 편지를 보낼 수 있어요.</li>
         <li>웰니스·키즈존 직원은 5일차부터 고용할 수 있어요. 상점 가격도 조정했어요.</li>
         <li>마감이 가까워지면 손님들이 이용을 마치고 자동문으로 나가요.</li>
       </ul>
       <form method="dialog"><button class="action" autofocus>게임 시작</button></form>
+    </dialog>
+    <dialog id="feedback-mailbox" aria-labelledby="mail-title">
+      <h2 id="mail-title">📮 고객의 소리</h2>
+      <p>구름숲을 하면서 좋았던 점이나 아쉬운 점을 들려주세요. 편지는 익명으로 도착하고 개발자 민지만 읽어요.</p>
+      <form method="dialog">
+        <textarea rows="4" maxlength="700" required aria-label="익명 편지 내용" placeholder="민지에게 보내는 편지 (최대 700자)"></textarea>
+        <p role="status" aria-live="polite"></p>
+        <button class="action" type="submit">익명으로 보내기</button>
+        <button class="action" type="button">닫기</button>
+      </form>
     </dialog>
     <dialog id="save-menu" aria-labelledby="save-title">
       <h2 id="save-title">게임 저장</h2>
