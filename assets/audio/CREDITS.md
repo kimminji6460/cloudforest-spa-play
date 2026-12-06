@@ -3,8 +3,8 @@
 이 폴더의 음원은 모두 CC0 1.0 또는 퍼블릭 도메인 원본을 가공한 것이다.
 상업적 이용, 수정, 재배포가 허용되고 저작자 표시 의무가 없다. 아래 표기는 출처 기록과 감사의 뜻으로 남긴다.
 
-- 라이선스 확인일: 2026-12-04 ~ 2026-12-05 (각 출처 페이지에서 파일별로 확인)
-- 이 문서는 `tools/audio/build_audio.py` 가 만든다 (생성일 2026-12-05). 직접 고치지 말고 스크립트의 표를 고친다.
+- 라이선스 확인일: 2026-12-04 ~ 2026-12-06 (각 출처 페이지에서 파일별로 확인)
+- 이 문서는 `tools/audio/build_audio.py` 가 만든다 (생성일 2026-12-06). 직접 고치지 말고 스크립트의 표를 고친다.
 
 | 파일 | 쓰임 | 원본 | 저작자 | 라이선스 | 가공 |
 | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,8 @@
 | `sfx_chew.mp3` | 음식을 먹을 때 ‘콱콱’ | [Apple crunch.wav](https://freesound.org/people/pallen33/sounds/405629/) | pallen33 (Freesound) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 씹는 소리 두 번(2.58~3.00초, 4.22~4.66초)을 이어 붙임, 250Hz 아래 제거, 음높이 18% 올림 |
 | `sfx_arcade.mp3` | 오락기 게임 시작 ‘삐용삐용’ | [Digital Audio — laser7.ogg](https://kenney.nl/assets/digital-audio) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 반복되는 소리 중 앞의 두 번(0.04~0.70초)만 사용 |
 | `sfx_sleep.mp3` | 잠들 때 ‘피유우~’ (사람 목소리·숨소리가 아닌 전자음) | [Digital Audio — highDown.ogg](https://kenney.nl/assets/digital-audio) | Kenney (www.kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 내려가는 전자음을 0.62배로 느리고 낮게, 2.6kHz 위를 줄이고 옅은 메아리 한 번, 길게 사라지는 페이드 (0.95초) |
+| `bgm_cider.mp3` | 상점에서 구매하는 배경음악 | [Apple Cider](https://github.com/gdquest-demos/godot-open-rpg/blob/d59f2f71bc046ac53239a4e590861269e7100a36/CREDITS.md) | Zane Little Music | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 전체 곡을 기본 음악 음량에 맞춰 인코딩 |
+| `bgm_insect.mp3` | 상점에서 구매하는 배경음악 | [Insect Factory](https://github.com/gdquest-demos/godot-open-rpg/blob/d59f2f71bc046ac53239a4e590861269e7100a36/CREDITS.md) | Zane Little Music | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 전체 곡을 기본 음악 음량에 맞춰 인코딩 |
 
 ## 라이선스를 확인한 근거
 
@@ -40,6 +42,8 @@
 - **Interface Sounds — drop_002.ogg** — 팩에 포함된 License.txt (Interface Sounds 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Interface%20Sounds/Audio/drop_002.ogg>
 - **Digital Audio — laser7.ogg** — 팩에 포함된 License.txt (Digital Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Digital%20Audio/Audio/laser7.ogg>
 - **Digital Audio — highDown.ogg** — 팩에 포함된 License.txt (Digital Audio 1.0, Creative Commons Zero). 내려받은 주소: <https://raw.githubusercontent.com/eturner58/game-assets/fc2cd355a8e7c1d8e625fd650abf64f50a1fddaa/kenney/Audio/Digital%20Audio/Audio/highDown.ogg>
+- **Apple Cider** — GDQuest 크레딧에 곡별 작곡가와 CC0가 명시되어 있다. 내려받은 주소: <https://raw.githubusercontent.com/gdquest-demos/godot-open-rpg/d59f2f71bc046ac53239a4e590861269e7100a36/assets/music/Apple%20Cider.mp3>
+- **Insect Factory** — GDQuest 크레딧에 곡별 작곡가와 CC0가 명시되어 있다. 내려받은 주소: <https://raw.githubusercontent.com/gdquest-demos/godot-open-rpg/d59f2f71bc046ac53239a4e590861269e7100a36/assets/music/Insect%20Factory.mp3>
 
 ## 참고
 
