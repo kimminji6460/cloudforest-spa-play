@@ -61,8 +61,11 @@
       #developer-tea input { box-sizing: border-box; width: 100%; padding: 9px; text-align: center;
         border: 1px solid #d5b593; border-radius: 8px; color: inherit; background: #fffdf8; font: 17px system-ui,sans-serif; user-select: text; -webkit-user-select: text; }
       #developer-tea [role="status"]:empty { display: none; }
+      #sound-menu label { display: flex; align-items: center; gap: 10px; padding: 10px 0; }
+      #sound-menu input { width: 21px; height: 21px; accent-color: #826049; }
+      #sound-menu select { min-width: 0; flex: 1; border-radius: 8px; padding: 6px; font: inherit; color: inherit; }
     </style>
-    <script type="module" crossorigin src="./assets/index-DZF3RHWn.js"></script>
+    <script type="module" crossorigin src="./assets/index-DKnmtD7X.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BmyqhxbJ.css">
   </head>
   <body>
@@ -70,6 +73,7 @@
     <dialog id="update-notice" aria-labelledby="update-title">
       <h2 id="update-title">구름숲 업데이트</h2>
       <ul>
+        <li>영업 화면 위쪽 음표를 누르면 배경음악을 고르거나 모든 소리를 끌 수 있어요.</li>
         <li>상점 아래 고객의 소리 우편함에서 개발자 민지에게 익명 편지를 보낼 수 있어요.</li>
         <li>웰니스·키즈존 직원은 5일차부터 고용할 수 있어요. 상점 가격도 조정했어요.</li>
         <li>마감이 가까워지면 손님들이 이용을 마치고 자동문으로 나가요.</li>
@@ -94,6 +98,12 @@
       </div>
       <p role="status" aria-live="polite"></p>
       <form method="dialog"><button class="action" autofocus>닫기</button></form>
+    </dialog>
+    <dialog id="sound-menu" aria-labelledby="sound-title">
+      <h2 id="sound-title">소리 설정</h2>
+      <label><input type="checkbox">전체 음소거</label>
+      <label>배경음악 <select aria-label="배경음악"></select></label>
+      <form method="dialog"><button class="action">게임으로 돌아가기</button></form>
     </dialog>
     <dialog id="save-menu" aria-labelledby="save-title">
       <h2 id="save-title">게임 저장</h2>
