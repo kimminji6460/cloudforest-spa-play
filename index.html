@@ -51,6 +51,17 @@
       #update-notice li + li { margin-top: 8px; }
       #update-notice .action, #save-menu form .action { background: #f6ce80; border-color: #bc9150; color: #4e3a26; font-weight: 700; }
       #save-menu form .action:active { background: #edbd67; }
+      #spa-naming { width: min(350px, 90vw); padding: 26px; }
+      #spa-naming h2 { line-height: 1.4; word-break: keep-all; }
+      #spa-naming .steam { display: block; color: #a25b46; font-size: 31px; line-height: 1; margin-bottom: 12px; }
+      #spa-naming input { display: block; box-sizing: border-box; width: 100%; margin: 16px 0 5px;
+        border: 1px solid #bb9578; border-radius: 10px; background: #fffdf8; color: inherit; padding: 11px;
+        font: 16px system-ui,sans-serif; user-select: text; -webkit-user-select: text; }
+      #spa-naming input:focus { outline: 2px solid #6d876e; outline-offset: 1px; }
+      #spa-naming small { color: #715e4f; }
+      #spa-naming .action { margin-top: 17px; background: #f6ce80; border-color: #bc9150; font-weight: 700; }
+      #spa-naming [role=status] { color: #a04433; }
+      #spa-naming [role=status]:empty { display: none; }
       #feedback-mailbox { max-height: 88dvh; overflow-y: auto; }
       #feedback-mailbox textarea { box-sizing: border-box; width: 100%; padding: 12px; font: 16px/1.4 system-ui,sans-serif;
         color: inherit; background: #fffdf8; border: 1px solid #bc9b77; border-radius: 10px; resize: vertical; user-select: text; -webkit-user-select: text; }
@@ -66,11 +77,21 @@
       #sound-menu select { min-width: 0; flex: 1; border-radius: 8px; padding: 6px; font: inherit; color: inherit; }
       .owner-exclusion { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); z-index: 10; width: max-content; max-width: 85vw; padding: 8px 14px; background: #493b30; color: white; border-radius: 10px; pointer-events: none; font: 14px/1.4 system-ui,sans-serif; }
     </style>
-    <script type="module" crossorigin src="./assets/index-DLVpBPOv.js"></script>
+    <script type="module" crossorigin src="./assets/index-bqNQL6ry.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BmyqhxbJ.css">
   </head>
   <body>
     <div id="game"></div>
+    <dialog id="spa-naming" aria-labelledby="spa-name-title">
+      <span class="steam" aria-hidden="true">♨︎</span>
+      <h2 id="spa-name-title"><label for="spa-name-input">나의 찜질방 이름을 정해 주세요</label></h2>
+      <form>
+        <input id="spa-name-input" type="text" placeholder="예) 노을 찜질방" maxlength="200" autocomplete="off" enterkeyhint="done" aria-describedby="spa-name-help spa-name-error">
+        <small id="spa-name-help">한글·영문·이모지로 최대 10자</small>
+        <p id="spa-name-error" role="status"></p>
+        <button class="action" type="submit">이 이름으로 시작</button>
+      </form>
+    </dialog>
     <dialog id="update-notice" aria-labelledby="update-title">
       <h2 id="update-title">구름숲 업데이트</h2>
       <ul>
