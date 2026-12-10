@@ -49,7 +49,7 @@
       #update-notice { width: min(350px, 90vw); max-height: 88dvh; overflow: auto; touch-action: pan-y; }
       #update-notice ul { padding-left: 1.25em; margin: 14px 0 20px; }
       #update-notice li + li { margin-top: 8px; }
-      #update-notice .action, #save-menu form .action { background: #f6ce80; border-color: #bc9150; color: #4e3a26; font-weight: 700; }
+      #towel-raise [value="accept"], #update-notice .action, #save-menu form .action { background: #f6ce80; border-color: #bc9150; color: #4e3a26; font-weight: 700; }
       #save-menu form .action:active { background: #edbd67; }
       #spa-naming { width: min(350px, 90vw); padding: 26px; }
       #spa-naming h2 { line-height: 1.4; word-break: keep-all; }
@@ -77,7 +77,7 @@
       #sound-menu select { min-width: 0; flex: 1; border-radius: 8px; padding: 6px; font: inherit; color: inherit; }
       .owner-exclusion { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); z-index: 10; width: max-content; max-width: 85vw; padding: 8px 14px; background: #493b30; color: white; border-radius: 10px; pointer-events: none; font: 14px/1.4 system-ui,sans-serif; }
     </style>
-    <script type="module" crossorigin src="./assets/index-CtJqRAbu.js"></script>
+    <script type="module" crossorigin src="./assets/index-Drj9yjqD.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BmyqhxbJ.css">
   </head>
   <body>
@@ -99,6 +99,15 @@
         <li>상점에서 다음 영업을 꽃잎탕으로 준비할 수 있어요.</li>
       </ul>
       <form method="dialog"><button class="action" autofocus>게임 시작</button></form>
+    </dialog>
+    <dialog id="towel-raise" aria-labelledby="towel-raise-title">
+      <h2 id="towel-raise-title">사장님, 월급 올려주세요!</h2>
+      <p>“수건 기다리는 손님이 많아요. 제가 두 배로 빠르게 가져다드릴게요!”</p>
+      <p data-terms></p>
+      <form method="dialog">
+        <button class="action" value="accept">일급 올려주기</button>
+        <button class="action" value="later">다음에</button>
+      </form>
     </dialog>
     <dialog id="feedback-mailbox" aria-labelledby="mail-title">
       <h2 id="mail-title">📮 고객의 소리</h2>
